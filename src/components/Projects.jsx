@@ -36,10 +36,6 @@ const meta = [
     tags: ["HTML", "Bootstrap", "CSS", "JS"],
     href: "https://www.ites-srl.it/index.html",
   },
-  {
-    tags: ["HTML", "Bootstrap", "CSS", "JS"],
-    href: "https://tabaccheria-lama.netlify.app/",
-  },
 ];
 
 const fadeUp = {

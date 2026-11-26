@@ -140,7 +140,7 @@ export const translations = {
       eyebrow: "Progetti",
       title: "Cosa ho costruito",
       description:
-        "Tre applicazioni full stack con Java, Spring Boot e Angular, più tre siti web per attività locali. Qui metto in pratica ciò che studio.",
+        "Tre applicazioni full stack con Java, Spring Boot e Angular, più due siti web per attività locali. Qui metto in pratica ciò che studio.",
       visit: "Visita il progetto",
       visitGithub: "Vedi su GitHub",
       items: [
@@ -163,10 +163,6 @@ export const translations = {
         {
           name: "ITES Srl",
           desc: "Sito aziendale per un'azienda di Taranto di servizi IT ed elettrici: timeline interattiva, brochure scaricabile e collegamenti a contatti, PEC e social. Ho seguito tutto il processo, dalla struttura dei contenuti al deploy.",
-        },
-        {
-          name: "Tabaccheria Lama",
-          desc: "Landing page per una tabaccheria: una presenza online semplice e diretta, costruita attorno all'immagine del brand.",
         },
       ],
     },
@@ -373,7 +369,7 @@ export const translations = {
       eyebrow: "Projects",
       title: "What I've built",
       description:
-        "Three full stack applications with Java, Spring Boot and Angular, plus three websites for local businesses. This is where I put what I study into practice.",
+        "Three full stack applications with Java, Spring Boot and Angular, plus two websites for local businesses. This is where I put what I study into practice.",
       visit: "Visit project",
       visitGithub: "View on GitHub",
       items: [
@@ -396,10 +392,6 @@ export const translations = {
         {
           name: "ITES Srl",
           desc: "A corporate website for a Taranto company in IT and electrical services: interactive timeline, downloadable brochure and links to contacts, certified email and social media. I handled the whole process, from content structure to deployment.",
-        },
-        {
-          name: "Tabaccheria Lama",
-          desc: "A landing page for a tobacconist: a simple, direct online presence built around the brand's image.",
         },
       ],
     },
